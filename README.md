@@ -1,3 +1,14 @@
+---
+title: DubStream
+emoji: 🎬
+colorFrom: purple
+colorTo: blue
+sdk: streamlit
+sdk_version: 1.32.0
+app_file: streamlit_app.py
+pinned: false
+---
+
 # DubStream
 
 **One command to dub any video into a foreign language.**
